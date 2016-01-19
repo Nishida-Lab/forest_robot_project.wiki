@@ -1,0 +1,5 @@
+# Welcome to the forest_robot_project wiki!
+### About
+This is the repository for the forest robot (named FR01).  
+**FR01** is created by [Nishida-Lab](http://lab.cntl.kyutech.ac.jp/~nishida/index.html) and [Ivan-Lab](https://www.ingegneria.unisalento.it/scheda_docente/-/people/ivan.giannoccaro).  
+It has rocker-bogie mecanism. Basecally, We use [ROS](http://www.ros.org/) for control and integration.
