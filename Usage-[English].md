@@ -13,7 +13,7 @@ So, If you want to see only that description data. You only need to launch follo
 roslaunch fr01_description fr01_rviz.rviz
 ```
 And with this command, you could see  
-[fr01_description_rviz](http://Nishida-Lab/forest_robot_project/.images/fr01_description_rviz.png)
+![fr01_description_rviz](https://github.com/Nishida-Lab/forest_robot_project/blob/readme/.images/fr01_description_rviz.png)
 
 ### Gazebo
 For Gazebo simulator, you only need to launch following command.
@@ -21,4 +21,4 @@ For Gazebo simulator, you only need to launch following command.
 roslaunch fr01_gazebo fr01_empty_world.launch
 ```
 And with this command, yo could see  
-[fr01_gazebo](http://Nishida-Lab/forest_robot_project/.images/fr01_gazebo.png)
+![fr01_gazebo](https://github.com/Nishida-Lab/forest_robot_project/blob/readme/.images/fr01_gazebo.png)
