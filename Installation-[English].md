@@ -6,8 +6,8 @@ And be careful, we use **indigo** version.
 0. Install ROS on your Ubuntu machine.
    If you want to know more, go [ROS Installation page](http://wiki.ros.org/indigo/Installation/Ubuntu).
 
-1. Create catkinized workspace.
-   **note : **Frome here `<catkin_ws>` means catkinized directory that you can chose your own directory you want.
+1. Create catkinized workspace.  
+   **NOTE :** Frome here `<catkin_ws>` means catkinized directory path that you like.
    ```bash
    mkdir -p <catkin_ws>/src
    cd <catkin_ws>/src
