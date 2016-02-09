@@ -39,3 +39,15 @@ And be careful, we use **indigo** version.
    catkin_make
    source devel/setup.bash
    ```
+
+### About additional packages
+
+If you want to add external pkg, you should use `wstool`.
+
+1. add snippets in `forest_robot_project/dependencies.rosinstall`
+
+2. cd `your_catkin_ws`
+
+3. `wstool merge -t src src/forest_robot_project/dependencies.rosinstall`
+
+4. `wstool update -t src`
