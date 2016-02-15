@@ -25,7 +25,7 @@ And be careful, we use **indigo** version.
 3. use wstool
    ```bash
    cd <catkin_ws>
-   wstool init src src/forest_robot_project/.rosinstall
+   wstool init src src/forest_robot_project/dependencies.rosinstall
    ```
 
 4. use rosdep and get the packages we need
