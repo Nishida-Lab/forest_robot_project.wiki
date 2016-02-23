@@ -16,12 +16,22 @@ And with this command, you could see
 ![fr01_description_rviz](https://github.com/Nishida-Lab/forest_robot_project/blob/master/.images/fr01_description_rviz.png)
 
 ### Gazebo
-For Gazebo simulator, you only need to launch following command.
+For Gazebo simulator, you need to launch following command.
 ```bash
 roslaunch fr01_gazebo fr01_empty_world.launch
 ```
+
 And with this command, you could see  
 ![fr01_gazebo](https://github.com/Nishida-Lab/forest_robot_project/blob/master/.images/fr01_gazebo.png)
+
+
+Launch the following command to check status of the robot on gazebo with rviz.
+```bash
+roslaunch fr01_description fr01_sim.launch 
+```
+
+On the branch named `use_diff_drive_controller` you can tele-operate by publishing the following topic.
+- `/fr01_diff_drive_controller/cmd_vel`
 
 Additionally, We use `JointPositionController` on each joints to move the simulated robot. That is, we can move the robot only by Position order (as of 2016/01/23). On this point, we already have discussion at [issue #4](https://github.com/Nishida-Lab/forest_robot_project/issues/4). Please help us about this point, if you do.
 
