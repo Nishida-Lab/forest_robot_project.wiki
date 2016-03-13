@@ -30,10 +30,17 @@ Launch the following command to check status of the robot on gazebo with rviz.
 roslaunch fr01_description fr01_sim.launch 
 ```
 
+Additionally, We use `JointPositionController` on each joints to move the simulated robot. That is, we can move the robot only by Position order (as of 2016/01/23). On this point, we already have discussion at [issue #4](https://github.com/Nishida-Lab/forest_robot_project/issues/4). Please help us about this point, if you do.
+
+# ros_controllers
+## rocker_bogie_controller
 On the branch named `use_diff_drive_controller` you can tele-operate by publishing the following topic.
 - `/fr01_diff_drive_controller/cmd_vel`
+Refer [rocker_bogie_controller] to see details.
 
-Additionally, We use `JointPositionController` on each joints to move the simulated robot. That is, we can move the robot only by Position order (as of 2016/01/23). On this point, we already have discussion at [issue #4](https://github.com/Nishida-Lab/forest_robot_project/issues/4). Please help us about this point, if you do.
+## diff_drive_controller
+On the branch named `use_diff_drive_controller` you can tele-operate by publishing the following topic.
+- `/fr01_diff_drive_controller/cmd_vel`
 
 ### Conclusion
 If you have some problem on the above. Please ask on issue page.
