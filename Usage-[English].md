@@ -37,7 +37,7 @@ Additionally, We use `JointPositionController` on each joints to move the simula
 On the branch named `use_diff_drive_controller` you can tele-operate by publishing the following topic.
 - `/fr01_diff_drive_controller/cmd_vel`
 
-See [rocker_bogie_controller](https://github.com/Nishida-Lab/forest_robot_project/wiki/rocker_bogie_controller) for details.
+See [rocker_bogie_controller Page](https://github.com/Nishida-Lab/forest_robot_project/wiki/rocker_bogie_controller) for details.
 
 ## diff_drive_controller
 On the branch named `use_diff_drive_controller` you can tele-operate by publishing the following topic.
