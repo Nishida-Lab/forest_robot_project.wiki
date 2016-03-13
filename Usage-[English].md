@@ -36,6 +36,7 @@ Additionally, We use `JointPositionController` on each joints to move the simula
 ## rocker_bogie_controller
 On the branch named `use_diff_drive_controller` you can tele-operate by publishing the following topic.
 - `/fr01_diff_drive_controller/cmd_vel`
+
 Refer [rocker_bogie_controller] to see details.
 
 ## diff_drive_controller
