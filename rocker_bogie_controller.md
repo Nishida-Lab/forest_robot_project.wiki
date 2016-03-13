@@ -25,7 +25,7 @@ The controller works with steer joints through a position interface and wheel jo
  - Not properly implemented yet.
 
 ## Important parameters
-See the following yaml file example.
+See the following yaml file example and please feel requirements from its parameter names.
 
 ```bash
 rosed fr01_control fr01_rocker_bogie_controller.yaml
