@@ -1,3 +1,15 @@
+# Overview
+Controller for rocker bogie drive wheel systems. Control is in the form of a velocity command, that is split then sent on the two steer and the four wheels of a rocker bogie drive configuration. Odometry is computed from the feedback from the hardware, and published.
+
+The controller is created based on `diff_drive_controller` so it is compatible with `ros_controller`.
+You can easily activate this controller same as other `ros_controllers` with which you should be familiar.
+
+# Velocity commands
+The controller works with a velocity twist from which it extracts the x component of the linear velocity and the z component of the angular velocity. Velocities on other components are ignored.
+
+# Hardware interface type
+The controller works with steer joints through a position interface and wheel joints through a velocity interface.
+
 # Description
 ## Subscribed Topics
 - /fr01_rocker_bogie_controller/cmd_vel (geometry_msgs/Twist)
@@ -64,7 +76,8 @@ fr01_rocker_bogie_controller:
 ```
 
 ## How to launch
-- First, load parameters from fr01_rocker_bogie_controller.yaml.
+- First, load parameters from `fr01_rocker_bogie_controller.yaml`.
+ - Of course you can also create your own yaml.
 - Next, spawn controller named `fr01_rocker_bogie_controller`.
 - Please do not specify namespace for now.
 
