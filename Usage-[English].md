@@ -10,7 +10,7 @@ Do not forget this !!
 We use Rviz for visualizer. And we already have `robot_description` data.
 So, If you want to see only that description data. You only need to launch following command.
 ```bash
-roslaunch fr01_description fr01_rviz.launch
+roslaunch fr01_description fr01.launch
 ```
 And with this command, you could see  
 ![fr01_description_rviz](https://github.com/Nishida-Lab/forest_robot_project/blob/master/.images/fr01_description_rviz.png)
