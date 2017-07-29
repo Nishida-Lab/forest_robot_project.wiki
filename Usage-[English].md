@@ -52,6 +52,7 @@ sudo chmod 777 /dev/ttyACM0
 sudo chmod 777 /dev/urbtc*
 ```
 Note: ttyUSB0 is USB-Serial board for Kondo Servo, ttyACM0 is Arduino Mega board, urbtc0 and urbtc1 are iMCs01 boards. If you have some errors, you should check corresponding board.
+
 7. Turn on Servo Power switch.
 8. Turn on Battery Power switch.
 9. Execute command on laptop.
